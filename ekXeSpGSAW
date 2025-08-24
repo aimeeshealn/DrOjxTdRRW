@@ -1,0 +1,17 @@
+```python
+import random
+
+questions = ["What is the capital of France?", 
+             "Who wrote Romeo and Juliet?", 
+             "What is the largest planet in our solar system?"]
+
+answer = random.choice(questions)
+print("Question: ", answer)
+
+if answer == questions[0]:
+    print("Paris")
+elif answer == questions[1]:
+    print("William Shakespeare")
+else:
+    print("Jupiter")
+```
